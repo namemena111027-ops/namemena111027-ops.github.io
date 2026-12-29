@@ -39,8 +39,8 @@ article+article{border-top:1px solid var(--ink)}
 .jacket{position:sticky;top:calc(var(--mast) + var(--room));container-type:inline-size}
 h2{font-weight:700}
 .chapter,.chapter i{display:flex;align-items:center}
-.chapter{flex-wrap:wrap;font-size:clamp(1rem,1.24vw,1.3125rem);letter-spacing:.27em;line-height:1.6;color:var(--red)}
-.chapter i{white-space:nowrap;font:400 .84em/1.2 var(--latin);text-transform:uppercase;letter-spacing:.15em;margin-left:1em;padding-top:.08em}
+.chapter{font-size:clamp(1rem,1.24vw,1.3125rem);letter-spacing:.27em;line-height:1.6;color:var(--red)}
+.chapter i{font:400 .84em/1.2 var(--latin);text-transform:uppercase;letter-spacing:.15em;margin-left:1em;padding-top:.08em}
 .chapter i::before{content:"";width:3.15em;border-top:1px solid currentcolor;margin-right:1.42em}
 .title{display:block;font-size:clamp(4rem,8.3vw,8rem);font-size:22cqw;line-height:1.18;letter-spacing:.034em;margin-top:clamp(1.15rem,2.2vw,2.6rem);margin-left:-.048em}
 .title>span{display:block}
@@ -56,15 +56,15 @@ h2{font-weight:700}
 .long-last .title>span:nth-child(2){margin-top:0}
 .long-last .title>span:nth-child(n+3){font-size:17.9cqw;line-height:1.3;color:var(--red)}
 .text{color:var(--copy);font-size:var(--size);line-height:2.02;letter-spacing:.045em;overflow-wrap:anywhere;text-align:justify;text-justify:inter-character;font-kerning:normal;text-wrap:pretty}
-.text p+p,.clauses>span+span{margin-top:1.02em}
+.text p+p,.clauses span+span{margin-top:1.02em}
 .text p.pause{margin-top:2em}
 .text p.strong{color:var(--ink);font-weight:700}
 .text .voice{color:var(--ink);font-size:1.32em;font-weight:700;line-height:1.7;letter-spacing:.065em;text-align:start;text-wrap:balance}
 .text .opening{font-size:1.5em;line-height:1.45;letter-spacing:.06em;margin:-.17em 0 1.02em}
 .text .voice:not(:first-child){margin-top:1.26em;color:var(--red)}
 .text .answer{margin-top:.3em!important}
-.clauses>span,.verses>span{display:block}
-.verses>span+span{margin-top:.18em}
+.clauses span,.verses span{display:block}
+.verses span+span{margin-top:.18em}
 .verdict span:last-child{font-size:1.16em;text-align:start;color:var(--red);font-weight:700}
 .pairs{border-left:1px solid var(--red);padding-left:1.15em;margin-block:1.7em!important;text-align:left;text-wrap:pretty}
 .refrain{display:grid;grid-template-columns:7.35em auto;text-align:start;align-items:baseline}
@@ -97,11 +97,8 @@ h2{font-weight:700}
  .text .end{margin-bottom:.52em}
 }
 @media(max-width:530px){
- :root{--mast:min(3.95rem,28vw);--room:2.7rem;--gutter:6.25vw;--size:1.095rem}
- h1{font-size:min(9.1vw,clamp(1.37rem,5.98vw,1.82rem));letter-spacing:.035em}
- .running .bound{gap:min(.65rem,3vw)}
- .byline{font-size:min(6.1vw,clamp(.875rem,3.85vw,1.3rem))}
- .chapter{font-size:min(5.75vw,1rem)}
+ :root{--mast:3.95rem;--room:2.7rem;--gutter:6.25vw;--size:1.095rem}
+ h1{font-size:clamp(1.37rem,5.98vw,1.82rem);letter-spacing:.035em}
  .chapter i::before{width:2.1em;margin-right:1.12em}
  .chapter i{margin-left:.8em}
  .text{margin-top:2.42rem}
@@ -111,7 +108,7 @@ h2{font-weight:700}
 }
 @media(max-width:359px){
  :root{--gutter:5vw}
- h1{font-size:min(1.35rem,9.1vw)}
+ h1{font-size:1.35rem}
  .chapter i{font-size:.79em}
 }
 @media(max-width:21em){.refrain span+span{margin-left:.4em}}
@@ -125,56 +122,4 @@ h2{font-weight:700}
  .title>span{display:inline;font-size:1em!important}
  .text{padding:0;margin:0;font-size:12pt;line-height:1.75;orphans:2;widows:2}
  .end{font-size:30pt}
-}
-
-/* The source remains a complete static book without JavaScript. */
-.text b{font:inherit;letter-spacing:inherit;white-space:nowrap}
-.verses .joint{display:inline-block;max-width:100%;vertical-align:top}
-@media(max-width:359px){.pairs{padding-left:.68em}}
-@media screen and (prefers-reduced-motion:no-preference){
-  /* The existing rule carries reading progress. The wordmark stays a native link. */
-  .running .bound{position:relative}
-  .running .bound::after{
-    content:"";position:absolute;inset:auto 0 -1px;height:2px;pointer-events:none;
-    background:var(--red);transform-origin:left;transform:scaleX(var(--read,0))
-  }
-  h1 a{display:inline-block;transform-origin:0 55%;transition:color 170ms ease-out,transform 240ms cubic-bezier(.2,.8,.25,1)}
-  h1 a:focus-visible{color:var(--red)}
-  @media(hover:hover){h1 a:hover{transform:translateY(-1.5px)}}
-  h1 a:active{transform:translateY(1px) scale(.965);transition-duration:55ms}
-
-  /* Only secondary type moves. The full line box and all reading anchors stay put. */
-  .chapter i::before{transform-origin:left;transform:scaleX(var(--rule,1))}
-  .title>span[style]{
-    transform:translateY(calc(min(.26em,20px) * var(--rest,0)));
-    opacity:calc(1 - .23 * var(--rest,0))
-  }
-  .text p,.clauses>span,.verses>span{opacity:calc(1 - .27 * var(--edge,0))}
-  .text .voice[style]{transform:translateY(calc(8px * var(--edge,0)))}
-  .refrain[style]>span:first-child{transform:translateX(calc(-.36em * var(--edge,0)))}
-  @media(forced-colors:none){
-    /* Two solid inks pass across a single copy of the title. */
-    @supports (background-clip:text) or (-webkit-background-clip:text){
-      .title>span:last-child[style],.long-last .title>span:nth-child(3)[style]{
-        background-image:linear-gradient(98deg,var(--red) 40%,var(--ink) 60%);
-        background-size:270% 100%;background-position:calc(100% * var(--wash,0)) center;
-        background-repeat:no-repeat;background-clip:text;-webkit-background-clip:text;
-        color:transparent
-      }
-      .title>span::selection{background-color:var(--red);color:var(--paper)}
-    }
-    /* Inline ink does not resize a word or change its line breaking. */
-    .text b[style]{
-      color:color-mix(in srgb,currentColor,var(--red) calc(100% * var(--inked,0)));
-      background-image:linear-gradient(var(--red),var(--red));background-repeat:no-repeat;
-      background-position:left bottom;background-size:calc(100% * var(--inked,0)) .075em;
-      -webkit-box-decoration-break:clone;box-decoration-break:clone
-    }
-    #p08-06 span:last-child b,#p12-07 b+b,#p21-01 b+b{background-position:right bottom}
-    .pairs[style]{position:relative;border-left-color:transparent}
-    .pairs[style]::before{
-      content:"";position:absolute;inset:0 auto 0 -1px;width:1px;
-      transform-origin:top;transform:scaleY(var(--rule,1));background-color:var(--red)
-    }
-  }
 }
