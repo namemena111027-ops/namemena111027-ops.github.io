@@ -1,45 +1,29 @@
 <!doctype html>
-<html lang="zh-Hant-TW" data-size="m" data-paper="day">
+<html lang="zh-Hant-TW" data-size="m" data-paper="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#191816">
 <title>PATIOR</title>
 <meta name="description" content="從〈歡迎來到文明社會〉到〈文明的自我審判〉，二十三篇關於服從、自由與文明的散文。">
 <link rel="preload" href="type/regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="type/bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="type/roman.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="book.css">
-<script>
-try {
- for (const [key,allowed] of [['size',['s','m','l']],['paper',['day','night']]]) {
-  const v=localStorage.getItem('patior-'+key);
-  if(allowed.includes(v)) document.documentElement.dataset[key]=v;
- }
-} catch {}
-</script>
-<script defer src="reading.js"></script>
+<link rel="preload" href="type/italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="book.css?v=2">
 </head>
 <body>
 <header class="running">
  <div class="bound">
  <h1><a href="#prologue" lang="la" aria-label="PATIOR，回到序章">PATIOR</a></h1>
- <nav class="tools" aria-label="閱讀工具">
-  <a class="toc-link" href="#index">目錄</a>
-  <div class="letter" hidden role="group" aria-label="正文字級">
-   <span aria-hidden="true">字級</span>
-   <button type="button" data-set="s" aria-label="小字" aria-pressed="false">小</button>
-   <button type="button" data-set="m" aria-label="中字" aria-pressed="true">中</button>
-   <button type="button" data-set="l" aria-label="大字" aria-pressed="false">大</button>
-  </div>
-  <button type="button" id="paper" aria-label="夜讀" hidden>夜讀</button>
- </nav>
+ <p class="byline" lang="en">Made By Lucius Rhinesonus</p>
  </div>
 </header>
 <main class="bound">
 <article id="prologue" aria-labelledby="title0" tabindex="-1">
   <div class="jacket">
     <h2 id="title0" class="plain measure4"><span class="chapter"><span>序章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Prologue</i></span><span class="title"><span>歡迎來到</span><span>文明社會</span></span></h2>
-    <nav aria-label="序章切換篇章" class="move"><span class="position"><b>01</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-01" aria-label="下一篇，第一章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p00-01" class="voice opening">誰說惡夢不會成真？</p>
 <p id="p00-02">至少在夢裡，「它們」還願意承認自己是怪物。現實中的怪物則穿著西裝，面帶微笑，教導我們如何成為一個善良的人。</p>
@@ -54,7 +38,6 @@ try {
 <article id="ch-01" aria-labelledby="title1" tabindex="-1">
   <div class="jacket">
     <h2 id="title1" class="plain measure5"><span class="chapter"><span>第一章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter I</i></span><span class="title"><span>一份從未</span><span>簽署的契約</span></span></h2>
-    <nav aria-label="第一章切換篇章" class="move"><span class="position"><b>02</b><span class="of">/</span>23</span><span class="rule"></span><a href="#prologue" aria-label="上一篇，序章">上一篇</a><a href="#ch-02" aria-label="下一篇，第二章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p01-01" class="strong">我們未曾同意出生，卻被要求對自己的一生負起全部責任。</p>
 <p id="p01-02">這大概是人類社會最成功的強迫交易。父母負責將我們帶到世界，學校負責教導我們服從，社會負責制定遊戲規則，至於遊戲輸了，責任自然由玩家自行承擔。</p>
@@ -66,7 +49,6 @@ try {
 <article id="ch-02" aria-labelledby="title2" tabindex="-1">
   <div class="jacket">
     <h2 id="title2" class="long measure6"><span class="chapter"><span>第二章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter II</i></span><span class="title"><span>教育，</span><span>或者說人格的</span><span>標準化工程</span></span></h2>
-    <nav aria-label="第二章切換篇章" class="move"><span class="position"><b>03</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-01" aria-label="上一篇，第一章">上一篇</a><a href="#ch-03" aria-label="下一篇，第三章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p02-01">我不知道這是誰的扭曲想法，將好幾百個青少年送進經費不足的學校，由那些多年前夢想就已破滅的人來管理，但我欣賞這種虐待癖。</p>
 <p id="p02-02" class="clauses"><span>畢竟，還有什麼比把一群正值青春的人關進水泥建築裡，每天聽著鐘聲移動、按照分數排列價值，更能體現文明社會的進步？</span><span>我們被教導獨立思考，前提是答案必須與標準答案一致；被鼓勵勇於發言，前提是別質疑權威；被要求發展個性，最後卻得穿著相同的制服，接受相同的評價，最迷人的莫過於那些口口聲聲宣揚夢想的人。</span><span>他們一面告訴我們未來充滿無限可能，一面用考試、排名與服從，精確計算每個人的人生，當然，這一切都是為了我們好。</span><span>畢竟，教育最偉大的成就，就是讓年輕人學會在尚未理解世界之前，先習慣被世界馴服，至於那些不願服從的人？別擔心，我們有個優雅的稱呼：問題學生。</span></p>
@@ -83,7 +65,6 @@ try {
 <article id="ch-03" aria-labelledby="title3" tabindex="-1">
   <div class="jacket">
     <h2 id="title3" class="long measure7"><span class="chapter"><span>第三章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter III</i></span><span class="title"><span>校慶，</span><span>一場關於</span><span>集體榮譽的儀式</span></span></h2>
-    <nav aria-label="第三章切換篇章" class="move"><span class="position"><b>04</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-02" aria-label="上一篇，第二章">上一篇</a><a href="#ch-04" aria-label="下一篇，第四章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p03-01">學校成立的初衷是為了教育學生。</p>
 <p id="p03-02">然而，到了學校生日這天，學生存在的意義似乎突然變成了證明學校值得慶祝。</p>
@@ -110,7 +91,6 @@ try {
 <article id="ch-04" aria-labelledby="title4" tabindex="-1">
   <div class="jacket">
     <h2 id="title4" class="long measure7"><span class="chapter"><span>第四章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter IV</i></span><span class="title"><span>思想，</span><span>一種需要</span><span>遵守規範的活動</span></span></h2>
-    <nav aria-label="第四章切換篇章" class="move"><span class="position"><b>05</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-03" aria-label="上一篇，第三章">上一篇</a><a href="#ch-05" aria-label="下一篇，第五章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p04-01">笛卡兒曾說：「我思故我在。」這句話放在現代社會，恐怕會造成嚴重的人口危機。畢竟，若思考是存在的必要條件，我認識的大多數人都不具備合法的生存資格。</p>
 <p id="p04-02">人類似乎對思考存在某種病態的恐懼。他們寧願花費數小時滑動螢幕，也不願花費幾分鐘質疑自己的人生。畢竟，獨立思考可能導致懷疑，而懷疑往往是社會最不歡迎的傳染病。</p>
@@ -122,7 +102,6 @@ try {
 <article id="ch-05" aria-labelledby="title5" tabindex="-1">
   <div class="jacket">
     <h2 id="title5" class="long measure6"><span class="chapter"><span>第五章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter V</i></span><span class="title"><span>共識，</span><span>或者說錯誤的</span><span>規模化生產</span></span></h2>
-    <nav aria-label="第五章切換篇章" class="move"><span class="position"><b>06</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-04" aria-label="上一篇，第四章">上一篇</a><a href="#ch-06" aria-label="下一篇，第六章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p05-01">尼采曾說過：「瘋狂在個人身上是罕見的，但在群體、政黨、民族與時代中，卻是常態。」</p>
 <p id="p05-02" class="clauses"><span>我向來不反對瘋狂，至少瘋子通常不會召開記者會，宣布自己的精神狀態代表全人類的共同利益，</span><span>人類是種奇妙的生物。一個人胡言亂語，會被送進精神病院；一群人胡言亂語，便成立組織；當整個國家開始胡言亂語，他們就把它寫進歷史課本，稱為民族精神，</span><span>更有趣的是，人類對真理的判斷往往取決於舉手的人數。只要贊同者夠多，荒謬便能升格為共識，偏見便能取得道德執照。至於提出異議的人，通常會被要求接受心理輔導，</span><span>我曾試圖理解這種集體智慧，直到發現所謂的團結，不過是讓一群缺乏獨立思考能力的人，獲得共同犯錯的勇氣。</span></p>
@@ -132,7 +111,6 @@ try {
 <article id="ch-06" aria-labelledby="title6" tabindex="-1">
   <div class="jacket">
     <h2 id="title6" class="long measure6"><span class="chapter"><span>第六章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter VI</i></span><span class="title"><span>面具，</span><span>人類最成功的</span><span>社交發明</span></span></h2>
-    <nav aria-label="第六章切換篇章" class="move"><span class="position"><b>07</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-05" aria-label="上一篇，第五章">上一篇</a><a href="#ch-07" aria-label="下一篇，第七章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p06-01">人們總說很高興見到你，即使他們最大的願望，就是你立刻消失。</p>
 <p id="p06-02" class="clauses"><span>他們把謊言稱為禮貌，把冷漠稱為成熟，把背叛稱為不得已，我欣賞人類的社交能力。能在互相厭惡時保持微笑，確實需要天賦，</span><span>尤其令人敬佩的是，他們能在背後將一個人貶得一文不值，轉身卻親切地詢問對方最近過得如何。這種精湛的表演，足以讓最優秀的演員感到羞愧，</span><span>他們熱衷於建立人際關係，卻又對真正的坦誠深惡痛絕。畢竟，說出真相可能破壞友誼，而虛偽至少能維持一場體面的聚會，</span><span>更有趣的是，當有人拒絕參與這場集體演出，選擇保持沉默或直言不諱時，反而會被指責不懂人情世故，</span><span>我逐漸明白，所謂情商，或許就是在厭惡一個人的同時，仍能讓對方誤以為自己深受喜愛，</span><span>至於真誠？那是留給不夠聰明的人承擔的社交風險，我終於理解人類為何如此重視面子。</span></p>
@@ -142,7 +120,6 @@ try {
 <article id="ch-07" aria-labelledby="title7" tabindex="-1">
   <div class="jacket">
     <h2 id="title7" class="long measure7"><span class="chapter"><span>第七章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter VII</i></span><span class="title"><span>孤獨，</span><span>一種尚未獲得</span><span>集體批准的自由</span></span></h2>
-    <nav aria-label="第七章切換篇章" class="move"><span class="position"><b>08</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-06" aria-label="上一篇，第六章">上一篇</a><a href="#ch-08" aria-label="下一篇，第八章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p07-01">孤獨並不可怕。可怕的是有人認為，你的獨處是一個等待他們解決的問題。</p>
 <p id="p07-02">人類似乎患有一種奇怪的疾病：只要看見有人獨自坐著，便會產生強烈的救援慾望。他們走近你，帶著慈善家般的微笑，詢問你是否寂寞，彷彿一個人安靜地活著，是某種尚未被醫學界正式命名的精神障礙。</p>
@@ -156,7 +133,6 @@ try {
 <article id="ch-08" aria-labelledby="title8" tabindex="-1">
   <div class="jacket">
     <h2 id="title8" class="long measure6"><span class="chapter"><span>第八章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter VIII</i></span><span class="title"><span>愛情，</span><span>一場關於</span><span>所有權的誤會</span></span></h2>
-    <nav aria-label="第八章切換篇章" class="move"><span class="position"><b>09</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-07" aria-label="上一篇，第七章">上一篇</a><a href="#ch-09" aria-label="下一篇，第九章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p08-01">人們把失去理智稱為墜入愛河，彷彿替一種病症取個浪漫的名字，就能讓它變得高尚。</p>
 <p id="p08-02">我始終不明白，為何人類如此熱衷於將精神上的失控包裝成生命中最美好的奇蹟。兩個原本具備獨立思考能力的個體，突然開始交換毫無營養的問候，監視彼此的行蹤，並將這種自願喪失自由的行為稱為忠誠。</p>
@@ -168,7 +144,6 @@ try {
 <article id="ch-09" aria-labelledby="title9" tabindex="-1">
   <div class="jacket">
     <h2 id="title9" class="long measure6"><span class="chapter"><span>第九章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter IX</i></span><span class="title"><span>社群媒體，</span><span>存在感的</span><span>公開交易市場</span></span></h2>
-    <nav aria-label="第九章切換篇章" class="move"><span class="position"><b>10</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-08" aria-label="上一篇，第八章">上一篇</a><a href="#ch-10" aria-label="下一篇，第十章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p09-01">我發現社群媒體是一個令人窒息的空洞，人們在那裡尋求毫無意義的認可。</p>
 <p id="p09-02">人類曾經仰望星空，試圖理解宇宙的奧祕。如今，他們低頭盯著螢幕，試圖理解為什麼自己的照片少了三個讚。不得不說，文明的進步確實令人動容。</p>
@@ -180,7 +155,6 @@ try {
 <article id="ch-10" aria-labelledby="title10" tabindex="-1">
   <div class="jacket">
     <h2 id="title10" class="long measure7"><span class="chapter"><span>第十章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter X</i></span><span class="title"><span>慈善，</span><span>公開展示的善良</span></span></h2>
-    <nav aria-label="第十章切換篇章" class="move"><span class="position"><b>11</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-09" aria-label="上一篇，第九章">上一篇</a><a href="#ch-11" aria-label="下一篇，第十一章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p10-01">人們熱衷於幫助弱者，尤其當附近有攝影機，能夠完整記錄他們的善良。</p>
 <p id="p10-02">他們將苦難變成故事，將同情變成流量，再將掌聲變成自己的榮耀。</p>
@@ -196,7 +170,6 @@ try {
 <article id="ch-11" aria-labelledby="title11" tabindex="-1">
   <div class="jacket">
     <h2 id="title11" class="long measure7"><span class="chapter"><span>第十一章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XI</i></span><span class="title"><span>公平，</span><span>一場起跑線</span><span>各不相同的競賽</span></span></h2>
-    <nav aria-label="第十一章切換篇章" class="move"><span class="position"><b>12</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-10" aria-label="上一篇，第十章">上一篇</a><a href="#ch-12" aria-label="下一篇，第十二章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p11-01">人類社會最令人著迷的地方，在於它可以將一場起點不同、資源不同、規則制定權不同的競賽，描述成每個人都擁有相同機會的制度。</p>
 <p id="p11-02">在這個社會裡，成績可能決定一個人是否受到肯定，財富影響他能夠擁有多少選擇，家庭背景則可能在他尚未開始競爭之前，便替他提供某些優勢或限制。</p>
@@ -221,7 +194,6 @@ try {
 <article id="ch-12" aria-labelledby="title12" tabindex="-1">
   <div class="jacket">
     <h2 id="title12" class="long measure6"><span class="chapter"><span>第十二章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XII</i></span><span class="title"><span>鏡中人，</span><span>反抗者與</span><span>壓迫者的距離</span></span></h2>
-    <nav aria-label="第十二章切換篇章" class="move"><span class="position"><b>13</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-11" aria-label="上一篇，第十一章">上一篇</a><a href="#ch-13" aria-label="下一篇，第十三章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p12-01">看完 2018 年電影《鏡中人》後，我就像水蛭吸血般愛上了 Maria 的經歷，或者說，遭遇。</p>
 <p id="p12-02">人類社會最令人著迷的地方，在於它總能把一場精心策劃的屠宰，包裝成公平公正的競賽。</p>
@@ -239,7 +211,6 @@ try {
 <article id="ch-13" aria-labelledby="title13" tabindex="-1">
   <div class="jacket">
     <h2 id="title13" class="long measure7"><span class="chapter"><span>第十三章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XIII</i></span><span class="title"><span>成功，</span><span>一種需要</span><span>持續證明的身分</span></span></h2>
-    <nav aria-label="第十三章切換篇章" class="move"><span class="position"><b>14</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-12" aria-label="上一篇，第十二章">上一篇</a><a href="#ch-14" aria-label="下一篇，第十四章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p13-01">人們耗費青春追求成功，最後用賺來的錢，購買失去青春後的慰藉。</p>
 <p id="p13-02" class="verses pairs"><span>他們將過勞稱為熱情，</span><span>將剝削稱為機會，</span><span>將崩潰稱為成長。</span></p>
@@ -255,7 +226,6 @@ try {
 <article id="ch-14" aria-labelledby="title14" tabindex="-1">
   <div class="jacket">
     <h2 id="title14" class="long measure8"><span class="chapter"><span>第十四章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XIV</i></span><span class="title"><span>正義，</span><span>一種具有</span><span>選擇性時效的原則</span></span></h2>
-    <nav aria-label="第十四章切換篇章" class="move"><span class="position"><b>15</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-13" aria-label="上一篇，第十三章">上一篇</a><a href="#ch-15" aria-label="下一篇，第十五章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p14-01">人們熱愛正義，尤其當正義不需要他們犧牲任何東西的時候。</p>
 <p id="p14-02">他們譴責別人的殘忍，卻對自己造成的痛苦保持令人欽佩的沉默。</p>
@@ -271,7 +241,6 @@ try {
 <article id="ch-15" aria-labelledby="title15" tabindex="-1">
   <div class="jacket">
     <h2 id="title15" class="long measure7"><span class="chapter"><span>第十五章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XV</i></span><span class="title"><span>正能量，</span><span>情緒的行政管理</span></span></h2>
-    <nav aria-label="第十五章切換篇章" class="move"><span class="position"><b>16</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-14" aria-label="上一篇，第十四章">上一篇</a><a href="#ch-16" aria-label="下一篇，第十六章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p15-01">人們總要求彼此保持正能量，彷彿悲傷是一種危害社會秩序的犯罪，而表現出痛苦，則是對集體幸福的公然挑釁。</p>
 <p id="p15-02">他們熟練地將絕望藏進微笑，把崩潰包裝成成長，再用一句「一切都會好起來的」，體面地終止所有不願面對的問題。</p>
@@ -285,7 +254,6 @@ try {
 <article id="ch-16" aria-labelledby="title16" tabindex="-1">
   <div class="jacket">
     <h2 id="title16" class="long measure6"><span class="chapter"><span>第十六章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XVI</i></span><span class="title"><span>文明，</span><span>或者說野蠻的</span><span>重新命名</span></span></h2>
-    <nav aria-label="第十六章切換篇章" class="move"><span class="position"><b>17</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-15" aria-label="上一篇，第十五章">上一篇</a><a href="#ch-17" aria-label="下一篇，第十七章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p16-01">人類自稱萬物之靈，卻需要無數條法律，提醒自己不要傷害同類。</p>
 <p id="p16-02">他們發明了文明來掩飾野蠻，再用更文明的方式完成相同的暴行。</p>
@@ -303,7 +271,6 @@ try {
 <article id="ch-17" aria-labelledby="title17" tabindex="-1">
   <div class="jacket">
     <h2 id="title17" class="long measure7"><span class="chapter"><span>第十七章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XVII</i></span><span class="title"><span>自由，</span><span>一座裝潢精美的</span><span>鳥籠</span></span></h2>
-    <nav aria-label="第十七章切換篇章" class="move"><span class="position"><b>18</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-16" aria-label="上一篇，第十六章">上一篇</a><a href="#ch-18" aria-label="下一篇，第十八章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p17-01">我們生活在一個最崇尚自由的時代。每個人都擁有決定自己人生的權利，前提是你已經具備足夠的資源、時間、教育、健康與安全感，並且別把選項「選得太離譜」。至於那些條件從何而來，沒有人關心。制度只負責宣布你是自由的，至於你是否真的有能力使用這份自由，則被歸類為你個人的問題。</p>
 <p id="p17-02">人類很早便學會群居，這是生存的智慧。後來，我們替群體建立規則，再把服從規則稱為「成熟」，把忍受不合理稱為「適應」，把沒有選擇稱為「務實」。至於棋盤為什麼只有這幾格、棋子為什麼只能走這幾步，別問！真正成熟的棋子，應該專心證明自己走得比別人漂亮！而不是質疑棋盤的格數！</p>
@@ -322,7 +289,6 @@ try {
 <article id="ch-18" aria-labelledby="title18" tabindex="-1">
   <div class="jacket">
     <h2 id="title18" class="plain measure5"><span class="chapter"><span>第十八章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XVIII</i></span><span class="title"><span>裝訂精美的</span><span>本子</span></span></h2>
-    <nav aria-label="第十八章切換篇章" class="move"><span class="position"><b>19</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-17" aria-label="上一篇，第十七章">上一篇</a><a href="#ch-19" aria-label="下一篇，第十九章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p18-01">這個世界似乎預設了一套完美的安裝指南。人人皆知社會該如何運轉、人生該如何度過、法律要求我們履行什麼義務。至於這些規範背後的「為什麼」，通常只需要一句「本來就是這樣」，便能優雅地終止所有追問。這彷彿是一場荒謬的交易：我們的人生附贈了厚厚的使用說明，卻被告知設計理由恕不奉告。</p>
 <p id="p18-02">當我們走出人類的聚落，進入原始的野林，這種荒謬感便會被無限放大。假如一頭熊打算將我當作晚餐，牠顯然不需要申請法律許可，更不會在動手前先確認我的「生存權」。對那頭熊而言，人類引以為傲的法條，大概只是一種口感較差的包裝紙。我們或許該自問，最可笑的究竟是熊的無知，還是我們竟以為只要把「保障」兩個字寫在紙上，危險就會自動解除？</p>
@@ -334,7 +300,6 @@ try {
 <article id="ch-19" aria-labelledby="title19" tabindex="-1">
   <div class="jacket">
     <h2 id="title19" class="long long-last measure7"><span class="chapter"><span>第十九章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XIX</i></span><span class="title"><span>人類創造了神，</span><span>相信神，</span><span>卻無法證明</span><span>神的存在</span></span></h2>
-    <nav aria-label="第十九章切換篇章" class="move"><span class="position"><b>20</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-18" aria-label="上一篇，第十八章">上一篇</a><a href="#ch-20" aria-label="下一篇，第二十章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p19-01">人類創造了神，卻無法證明神的存在；替神撰寫經典，卻宣稱文字來自神的啟示；親手雕刻神的面孔，最後跪在自己的作品面前，祈求祂指引自己的人生。</p>
 <p id="p19-02">我欣賞這種藝術形式。畢竟，米開朗基羅至少沒有要求世人服從他的大理石雕像。</p>
@@ -371,7 +336,6 @@ try {
 <article id="ch-20" aria-labelledby="title20" tabindex="-1">
   <div class="jacket">
     <h2 id="title20" class="plain measure4"><span class="chapter"><span>第二十章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XX</i></span><span class="title"><span>關於我的</span><span>初戀</span></span></h2>
-    <nav aria-label="第二十章切換篇章" class="move"><span class="position"><b>21</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-19" aria-label="上一篇，第十九章">上一篇</a><a href="#ch-21" aria-label="下一篇，第二十一章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p20-01">薩特曾說過：「他人即地獄」</p>
 <p id="p20-02" class="voice answer">他是我的初戀。</p>
@@ -387,7 +351,6 @@ try {
 <article id="ch-21" aria-labelledby="title21" tabindex="-1">
   <div class="jacket">
     <h2 id="title21" class="plain measure4"><span class="chapter"><span>第二十一章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Chapter XXI</i></span><span class="title"><span>叔本華的</span><span>樂觀</span></span></h2>
-    <nav aria-label="第二十一章切換篇章" class="move"><span class="position"><b>22</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-20" aria-label="上一篇，第二十章">上一篇</a><a href="#epilogue" aria-label="下一篇，終章">下一篇</a></nav>
   </div>
   <div class="text"><p id="p21-01">叔本華認為：「人生是一座在痛苦與無聊之間擺盪的鐘擺。」我欣賞他的樂觀。畢竟，他竟然認為人類的痛苦還有暫時停止的時候。</p>
 <p id="p21-02">人們出生時放聲大哭，周圍的人卻歡欣鼓舞。我始終認為，這是人類最早的一場誤會。嬰兒顯然已經察覺事情不妙，而成年人則忙著慶祝又一名受害者加入這場實驗。</p>
@@ -402,7 +365,6 @@ try {
 <article id="epilogue" aria-labelledby="title22" tabindex="-1">
   <div class="jacket">
     <h2 id="title22" class="plain measure4"><span class="chapter"><span>終章<span class="vh">：</span></span><i lang="en" aria-hidden="true">Epilogue</i></span><span class="title"><span>文明的</span><span>自我審判</span></span></h2>
-    <nav aria-label="終章切換篇章" class="move"><span class="position"><b>23</b><span class="of">/</span>23</span><span class="rule"></span><a href="#ch-21" aria-label="上一篇，第二十一章">上一篇</a><a href="#prologue">回序章</a></nav>
   </div>
   <div class="text"><p id="p22-01">我曾經認為，人類社會不過是一場關於支配與服從的競賽。</p>
 <p id="p22-02">強者制定規則，弱者學習適應；勝利者解釋自己的成功，失敗者則被要求反省自己的不足。</p>
@@ -444,9 +406,5 @@ try {
 <p id="p22-38" class="voice last">而是一座規模龐大的屠宰場。</p><div class="end" lang="en">The End <span>?</span></div></div>
 </article>
 </main>
-<nav id="index" class="contents bound" aria-labelledby="heading-index">
- <div class="top-index"><h2 id="heading-index">目錄</h2><button type="button" id="close-index" hidden>關閉</button></div>
- <ol><li><a href="#prologue"><span>序章</span><span>歡迎來到文明社會</span></a></li><li><a href="#ch-01"><span>第一章</span><span>一份從未簽署的契約</span></a></li><li><a href="#ch-02"><span>第二章</span><span>教育，或者說人格的標準化工程</span></a></li><li><a href="#ch-03"><span>第三章</span><span>校慶，一場關於集體榮譽的儀式</span></a></li><li><a href="#ch-04"><span>第四章</span><span>思想，一種需要遵守規範的活動</span></a></li><li><a href="#ch-05"><span>第五章</span><span>共識，或者說錯誤的規模化生產</span></a></li><li><a href="#ch-06"><span>第六章</span><span>面具，人類最成功的社交發明</span></a></li><li><a href="#ch-07"><span>第七章</span><span>孤獨，一種尚未獲得集體批准的自由</span></a></li><li><a href="#ch-08"><span>第八章</span><span>愛情，一場關於所有權的誤會</span></a></li><li><a href="#ch-09"><span>第九章</span><span>社群媒體，存在感的公開交易市場</span></a></li><li><a href="#ch-10"><span>第十章</span><span>慈善，公開展示的善良</span></a></li><li><a href="#ch-11"><span>第十一章</span><span>公平，一場起跑線各不相同的競賽</span></a></li><li><a href="#ch-12"><span>第十二章</span><span>鏡中人，反抗者與壓迫者的距離</span></a></li><li><a href="#ch-13"><span>第十三章</span><span>成功，一種需要持續證明的身分</span></a></li><li><a href="#ch-14"><span>第十四章</span><span>正義，一種具有選擇性時效的原則</span></a></li><li><a href="#ch-15"><span>第十五章</span><span>正能量，情緒的行政管理</span></a></li><li><a href="#ch-16"><span>第十六章</span><span>文明，或者說野蠻的重新命名</span></a></li><li><a href="#ch-17"><span>第十七章</span><span>自由，一座裝潢精美的鳥籠</span></a></li><li><a href="#ch-18"><span>第十八章</span><span>裝訂精美的本子</span></a></li><li><a href="#ch-19"><span>第十九章</span><span>人類創造了神，相信神，卻無法證明神的存在</span></a></li><li><a href="#ch-20"><span>第二十章</span><span>關於我的初戀</span></a></li><li><a href="#ch-21"><span>第二十一章</span><span>叔本華的樂觀</span></a></li><li><a href="#epilogue"><span>終章</span><span>文明的自我審判</span></a></li></ol>
-</nav>
 </body>
 </html>
